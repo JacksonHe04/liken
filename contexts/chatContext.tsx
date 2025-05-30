@@ -1,6 +1,4 @@
 "use client"
-
-// 导入必要的模块和类型
 import { createContext, useContext, useState, ReactNode } from "react"
 import { chatDB } from "@/lib/db/chatDb"
 
